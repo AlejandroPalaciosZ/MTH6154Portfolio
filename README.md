@@ -6,12 +6,12 @@ My notes, worked examples, solved exercises and Excel models for the
 module MTH6154 Financial Mathematics I.
 
 | Week | Lesson | Notes | Spreadsheet |
-|---|---|---|---|
-| 1 | Interest rates | |[01-InterestRates.xlsx](./spreadsheets/01-InterestRates.xlsx)
-| 2 | Present value | 
-| 3 | Immunisation | | |
-| 4 | Bonds | | |
-| 5 | Stochastic interest rates | | |
-| 6 | Equities and derivatives | | |
+|------|--------|-------|-------------|
+| 1 | Interest rates | [01-InterestRates.md](./lessons/01-InterestRates.md) | [01-InterestRates.xlsx](./spreadsheets/01-InterestRates.xlsx) |
+| 2 | Present value | [02-PresentValue.md](./lessons/02-PresentValue.md) | [02-PresentValue.xlsx](./spreadsheets/02-PresentValue.xlsx) |
+| 3 | Immunisation | [03-Immunisation.md](./lessons/03-Immunisation.md) | [03-Immunisation.xlsx](./spreadsheets/03-Immunisation.xlsx) |
+| 4 | Bonds | [04-Bonds.md](./lessons/04-Bonds.md) | [04-Bonds.xlsx](./spreadsheets/04-Bonds.xlsx) |
+| 5 | Stochastic interest rates | [05-StochasticInterestRates.md](./lessons/05-StochasticInterestRates.md) | [05-StochasticInterestRates.xlsx](./spreadsheets/05-StochasticInterestRates.xlsx) |
+| 6 | Equities and derivatives | [06-EquitiesAndDerivatives.md](./lessons/06-EquitiesAndDerivatives.md) | [06-EquitiesAndDerivatives.xlsx](./spreadsheets/06-EquitiesAndDerivatives.xlsx) |
 
 ## AI use
