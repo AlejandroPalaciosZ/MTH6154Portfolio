@@ -26,10 +26,26 @@ $$
 Suppose I have £1,250 saved towards buying a new laptop in
 3 years. I put the money into a savings account offering an
 annual interest rate of 4.5%. I want to compare how much
-money I would have if interest was compounded annually
-or quarterly.
-### 1. Annual compounding
-Using the compound interest formula:
+money I would have using simple interest, annual compounding
+and quarterly compounding.
+### 1. Simple interest
+With simple interest, interest is only calculated on the
+original amount invested.
+Using the formula:
+$$
+A=P(1+rt)
+$$
+Substituting the values:
+$$
+A=1250(1+0.045(3))
+$$
+$$
+A=£1,418.75
+$$
+### 2. Annual compounding
+With compound interest, interest is also earned on interest
+from previous years.
+Using the formula:
 $$
 A=P(1+r)^t
 $$
@@ -40,7 +56,7 @@ $$
 $$
 A=£1,426.46
 $$
-### 2. Quarterly compounding
+### 3. Quarterly compounding
 With quarterly compounding, interest is added 4 times
 per year.
 Using the formula:
@@ -54,15 +70,22 @@ $$
 $$
 A=£1,429.59
 $$
-### 3. Comparing the results
-The difference between the two methods is:
+### 4. Comparing the results
+The final amounts are:
+- Simple interest: £1,418.75
+- Annual compounding: £1,426.46
+- Quarterly compounding: £1,429.59 
+
+The difference between simple interest and quarterly
+compounding is:
 $$
-1429.59-1426.46=£3.13
+1429.59-1418.75=£10.84
 $$
-Quarterly compounding gives a slightly higher final
-amount because interest is added more often. This means
-the interest earned can start earning additional interest
-sooner.
+Quarterly compounding gives the highest final amount,
+followed by annual compounding and then simple interest.
+This is because compound interest earns interest on previous
+interest, and more frequent compounding increases the
+amount earned.
 ## Solved exercises
 
 ### Exercise 1.x (from Exercise Sheet 1)
