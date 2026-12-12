@@ -38,59 +38,42 @@ Overall, this lesson showed how duration and convexity can
 help us choose assets that protect future liabilities against
 small changes in interest rates.
 ## My example
-
 Suppose I need to pay £1,000 in 3 years. I have an
 investment that will pay me £500 in Year 1 and £600
 in Year 2.
 
 I want to compare the present value and duration of
 my assets and liability using an interest rate of 5%.
-
 ### 1. Present value of the assets
-
 I discount each payment back to today.
-
 $$
 PV_A=\frac{500}{1.05}+\frac{600}{1.05^2}
 $$
-
 $$
 PV_A=476.19+544.22=£1,020.41
 $$
-
 ### 2. Present value of the liability
-
 The liability is £1,000 due in 3 years.
-
 $$
 PV_L=\frac{1000}{1.05^3}
 $$
-
 $$
 PV_L=£863.84
 $$
-
 The assets have a higher present value than the liability,
 so they are not matched.
-
 ### 3. Duration of the assets
-
 Duration measures the average timing of the cash flows,
 weighted by their present values.
-
 $$
 D_A=\frac{1(476.19)+2(544.22)}{1020.41}
 $$
-
 $$
 D_A\approx1.53\text{ years}
 $$
-
 ### 4. Duration of the liability
-
 Since the liability is a single payment in Year 3,
 its duration is simply:
-
 $$
 D_L=3\text{ years}
 $$
@@ -107,12 +90,45 @@ To immunise the liability, I would need to adjust my
 assets so their present value and duration match the
 liability, while also checking the convexity condition.
 ## Solved exercises
-
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
+### Exercise 1 a and b
+<details>
+<summary>Click to view solutions</summary>
+<br>
+<img src="../images/Week%203%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
 
-[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx): what it
-does, which cells to change and what to look at.
+[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx)
+
+This spreadsheet shows how bonds can be used to
+protect a future liability against changes in
+interest rates.
+
+The model calculates the present value, duration
+and convexity of a liability and two bonds.
+
+The blue cells can be changed to test different values:
+
+- **B5:** Annual interest rate.
+- **B6:** Liability amount.
+- **C6:D6:** Bond face values.
+- **C7:D7:** Bond coupon rates.
+- **B8:D8:** Time to maturity.
+- **B9:B10:** Interest-rate stress tests.
+
+The spreadsheet calculates how many units of each
+bond are needed to match the present value and
+duration of the liability.
+
+It then checks the convexity condition to see
+whether the assets are immunised.
+
+Finally, the model tests what happens when interest
+rates increase or decrease. The results show that
+the assets and liability have the same present value
+at 5%, but the assets have a small surplus when
+interest rates change to 4% or 6%.
+
+Overall, the model shows how duration and convexityility against small changes
+in interest rates.
