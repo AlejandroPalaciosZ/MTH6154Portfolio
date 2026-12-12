@@ -87,12 +87,39 @@ This is because compound interest earns interest on previous
 interest, and more frequent compounding increases the
 amount earned.
 ## Solved exercises
-
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
+### Exercise 1 (a–b) and 6
+<details>
+<summary>Exercise 1 (a–b) and Exercise 6 - Click to view solutions</summary>
+<br>
+<img src="../images/Week%201%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx)
+
+This spreadsheet compares how an investment grows using
+simple interest, compound interest and continuous compounding.
+It also shows how different compounding frequencies affect
+the effective annual interest rate.
+
+The yellow cells are the inputs that can be changed:
+
+- **B6:** Starting investment amount.
+- **B7:** Annual interest rate.
+- **B8:** Number of years. (With a max of 50)
+- **B9:** Number of times interest is compounded per year.
+
+Changing these values updates the calculations and the
+investment growth chart.
+
+The chart compares the different methods over time.
+It shows that compound interest grows faster than simple
+interest because interest is earned on previous interest.
+Increasing the compounding frequency also increases the
+final amount for the same positive nominal interest rate.
+
+The spreadsheet also compares effective annual interest
+rates for different compounding frequencies, allowing
+us to see how often interest is added affects the
+actual yearly return.
