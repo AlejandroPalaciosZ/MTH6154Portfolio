@@ -41,51 +41,37 @@ year for the next 3 years.
 
 I want to find out whether the investment is worth it,
 assuming an annual interest rate of 5%.
-
 ### 1. Present value of the payments
-
 To find the present value, I discount each future payment
 back to today using:
-
 $$
 PV=\sum_{t=1}^{n}\frac{a_t}{(1+r)^t}
 $$
-
 Substituting the values:
-
 $$
 PV=\frac{600}{1.05}
 +\frac{600}{1.05^2}
 +\frac{600}{1.05^3}
 $$
-
 $$
 PV=571.43+544.22+518.30
 $$
-
 $$
 PV=£1,633.95
 $$
-
 ### 2. Net present value (NPV)
-
 The investment costs £1,500, so I subtract this from
 the present value of the future payments.
-
 $$
 NPV=PV-\text{Initial Investment}
 $$
-
 $$
 NPV=1633.95-1500
 $$
-
 $$
 NPV=£133.95
 $$
-
 ### 3. Conclusion
-
 The NPV is positive, meaning the present value of the
 payments is higher than the initial investment.
 
@@ -94,8 +80,36 @@ This means the investment would be worthwhile at a
 in present value than it costs.
 
 ## Solved exercises
+### Exercise 1 and 4
+<details>
+<summary>Click to view solutions</summary>
+<br>
+<img src="../images/Week%202%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
+[02-PresentValue.xlsm](../spreadsheets/02-PresentValue.xlsm)
 
-[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx): what it
-does, which cells to change and what to look at.
+This spreadsheet shows how future payments are discounted
+to find their present value. It also calculates the net
+present value (NPV) and internal rate of return (IRR)
+of an investment.
+
+The blue cells can be changed to test different values:
+- **B4:** Annual interest rate.
+- **B6:** Annual perpetuity payment.
+- **B7:** Future payment amount.
+- **B8:** Time until the future payment.
+- **B14:B19:** Investment cash flows.
+
+Changing these inputs updates the present value
+calculations, NPV and IRR.
+
+The spreadsheet also has a Goal Seek button that
+automatically changes the interest rate until NPV
+equals zero. This allows us to compare the result
+with the IRR calculated using Excel's IRR function.
+
+Overall, the model shows how interest rates affect
+present values and how NPV and IRR can be used
+to
