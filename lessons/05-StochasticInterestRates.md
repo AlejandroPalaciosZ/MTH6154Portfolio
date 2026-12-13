@@ -144,6 +144,9 @@ are different possible interest rates.
 ## Solved exercises
 
 ### Exercise 2 and 4a
+<img src="../images/Week%205%20Q2.png" width="600">
+
+<img src="../images/Week%205%20Q4.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

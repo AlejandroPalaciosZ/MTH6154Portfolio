@@ -109,6 +109,7 @@ assets so their present value and duration match the
 liability, while also checking the convexity condition.
 ## Solved exercises
 ### Exercise 2 a and b
+<img src="../images/Week%203%20Q2.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

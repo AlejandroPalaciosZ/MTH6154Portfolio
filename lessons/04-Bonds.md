@@ -127,6 +127,7 @@ value is lower than its face value.
 
 ## Solved exercises
 ### Exercise 5 and 6
+<img src="../images/Week%204%20Q.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

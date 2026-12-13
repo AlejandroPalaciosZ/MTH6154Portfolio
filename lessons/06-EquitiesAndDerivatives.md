@@ -156,6 +156,7 @@ have an initial cost.
 ## Solved exercises
 
 ### Exercise 3 and 4
+<img src="../images/Week%206%20Q.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

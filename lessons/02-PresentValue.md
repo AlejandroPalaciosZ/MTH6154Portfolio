@@ -96,6 +96,9 @@ in present value than it costs.
 
 ## Solved exercises
 ### Exercise 1 and 4
+<img src="../images/Week%202%20Q1.png" width="600">
+
+<img src="../images/Week%202%20Q4.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

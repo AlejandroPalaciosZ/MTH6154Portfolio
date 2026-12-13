@@ -101,8 +101,12 @@ interest, and more frequent compounding increases the
 amount earned.
 ## Solved exercises
 ### Exercise 1 (a–b) and 6
+<img src="../images/Week%201%20Q1.png" width="600">
+
+<img src="../images/Week%201%20Q6.png" width="600">
+
 <details>
-<summary>Exercise 1 (a–b) and Exercise 6 - Click to view solutions</summary>
+<summary>Click to view solutions</summary>
 <br>
 <img src="../images/Week%201%20Solutions.jpg" width="500">
 </details>
