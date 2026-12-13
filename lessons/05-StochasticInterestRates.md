@@ -132,5 +132,34 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
+
+This spreadsheet shows how an investment grows when
+interest rates change randomly each year.
+
+The model uses RANDARRAY to generate random numbers,
+which are used to select different interest rates
+based on their probabilities.
+
+The blue cells can be changed to test different values:
+
+- **B6:** Initial investment amount.
+- **B7:** Number of years (1–5).
+- **B8:** Number of simulations.
+- **B9:** Histogram bin width.
+- **A12:A14:** Possible annual interest rates.
+- **B12:B14:** Probability of each interest rate.
+
+The spreadsheet runs multiple simulations and calculates
+the final investment value for each one.
+
+It then calculates the average, standard deviation,
+minimum and maximum of the simulated values.
+
+The histogram shows how the final investment values
+are distributed across the simulations.ated average with
+the theoretical expected value.
+
+Overall, the spreadsheet shows how random interest
+rates affect investment growth and how simulations
+can help us understand the possible outcomes.
