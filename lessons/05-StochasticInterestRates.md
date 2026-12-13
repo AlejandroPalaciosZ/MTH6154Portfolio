@@ -148,10 +148,11 @@ are different possible interest rates.
 
 <img src="../images/Week%205%20Q4.png" width="600">
 <details>
-<summary>Click to view solutions</summary>
+<summary><strong>Click to view solutions</strong></summary>
 <br>
 <img src="../images/Week%205%20Solutions.jpg" width="500">
 </details>
+<br><br>
 
 ## Spreadsheet
 [05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)

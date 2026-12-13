@@ -158,10 +158,11 @@ have an initial cost.
 ### Exercise 3 and 4
 <img src="../images/Week%206%20Q.png" width="600">
 <details>
-<summary>Click to view solutions</summary>
+<summary><strong>Click to view solutions</strong></summary>
 <br>
 <img src="../images/Week%206%20Solutions.jpg" width="500">
 </details>
+<br><br>
 
 ## Spreadsheet
 

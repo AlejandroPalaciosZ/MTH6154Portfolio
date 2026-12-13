@@ -128,12 +128,14 @@ value is lower than its face value.
 ## Solved exercises
 ### Exercise 5a and 6
 <img src="../images/Week%204%20Q5.png" width="600">
+
 <img src="../images/Week%204%20Q6.png" width="600">
 <details>
-<summary>Click to view solutions</summary>
+<summary><strong>Click to view solutions</strong></summary>
 <br>
 <img src="../images/Week%204%20Solutions.jpg" width="500">
 </details>
+<br><br>
 
 ## Spreadsheet
 

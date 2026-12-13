@@ -113,12 +113,13 @@ liability, while also checking the convexity condition.
 
 <img src="../images/Week%203%20Q6.png" width="600">
 <details>
-<summary>Click to view solutions</summary>
+<summary><strong>Click to view solutions</strong></summary>
 <br>
 <img src="../images/Week%203%20Solutions.jpg" width="500">
 
 <img src="../images/Week%203%20Solutions_6.jpg" width="500">
 </details>
+<br><br>
 
 ## Spreadsheet
 
