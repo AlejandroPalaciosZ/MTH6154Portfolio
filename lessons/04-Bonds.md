@@ -108,12 +108,45 @@ is higher than the coupon rate, the bond's present
 value is lower than its face value.
 
 ## Solved exercises
-
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
+### Exercise 5 and 6
+<details>
+<summary>Click to view solutions</summary>
+<br>
+<img src="../images/Week%204%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx): what it
-does, which cells to change and what to look at.
+[04-Bonds.xlsm](../spreadsheets/04-Bonds.xlsm)
+
+This spreadsheet shows how to calculate the present
+value and yield of a bond using its coupon payments
+and redemption value.
+
+The blue cells can be changed to test different values:
+
+- **B5:** Bond face value.
+- **B6:** Annual coupon rate.
+- **B7:** Years until maturity.
+- **B8:** Market interest rate.
+- **B9:** Quoted market price.
+- **B10:** Redemption multiple.
+- **G24:G35:** Spot rates for different years.
+
+The maturity date is calculated automatically using
+the settlement date and the number of years in B7.
+
+Changing these inputs updates the bond calculations
+and the price-yield chart.
+
+The spreadsheet also has a Goal Seek button that
+changes the market interest rate until the calculated
+bond price matches the quoted market price.
+
+I also used Excel's PRICE and YIELD functions to
+check that they give the same results as my
+calculations.
+
+Overall, the model shows how coupon payments,
+rest rates affect bond prices
+and yields.
