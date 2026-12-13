@@ -108,12 +108,16 @@ To immunise the liability, I would need to adjust my
 assets so their present value and duration match the
 liability, while also checking the convexity condition.
 ## Solved exercises
-### Exercise 2 a and b
+### Exercise 2 a,b and 6
 <img src="../images/Week%203%20Q2.png" width="600">
+
+<img src="../images/Week%203%20Q6.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>
 <img src="../images/Week%203%20Solutions.jpg" width="500">
+
+<img src="../images/Week%203%20Solutions_6.jpg" width="500">
 </details>
 
 ## Spreadsheet
