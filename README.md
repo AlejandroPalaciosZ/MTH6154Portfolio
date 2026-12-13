@@ -15,3 +15,7 @@ module MTH6154 Financial Mathematics I.
 | 6 | Equities and derivatives | [06-EquitiesAndDerivatives.md](./lessons/06-EquitiesAndDerivatives.md) | [06-EquitiesAndDerivatives.xlsx](./spreadsheets/06-EquitiesAndDerivatives.xlsx) |
 
 ## AI use
+I used AI to:
+- Sense-check my summaries and formulas throughout the project.
+- Help with Markdown and LaTeX notation.
+- Assisting in checking my VBA code.
