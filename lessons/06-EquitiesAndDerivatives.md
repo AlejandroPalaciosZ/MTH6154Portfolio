@@ -35,7 +35,7 @@ and calculate the probability of reaching a
 particular future value.
 
 $$
-S_n\sim\operatorname{LogNormal}(n\mu,n\sigma^2)
+S_n\sim\mathrm{LogNormal}(n\mu,n\sigma^2)
 $$
 
 Overall, this lesson showed how shares, forwards
@@ -190,5 +190,4 @@ The spreadsheet includes three charts showing
 the payoffs of call options, put options and
 forward contracts.
 
-Overall, the model showsracts depend on the share price
-and how the fair forward price is calculated.
+Overall, the model shows how the payoffs of different contracts depend on the share price and how the fair forward price is calculated.

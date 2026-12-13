@@ -29,8 +29,8 @@ $$
 Finally, we looked at Redington immunisation, where we try to
 match the present value and duration of assets and liabilities,
 while making sure the assets have greater convexity.
-$$
 
+$$
 PV_A=PV_L
 $$
 
@@ -108,7 +108,7 @@ To immunise the liability, I would need to adjust my
 assets so their present value and duration match the
 liability, while also checking the convexity condition.
 ## Solved exercises
-### Exercise 1 a and b
+### Exercise 2 a and b
 <details>
 <summary>Click to view solutions</summary>
 <br>

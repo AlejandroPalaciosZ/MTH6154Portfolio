@@ -127,4 +127,4 @@ with the IRR calculated using Excel's IRR function.
 
 Overall, the model shows how interest rates affect
 present values and how NPV and IRR can be used
-to
+to compare investments.

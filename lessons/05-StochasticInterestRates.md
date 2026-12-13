@@ -176,7 +176,7 @@ It then calculates the average, standard deviation,
 minimum and maximum of the simulated values.
 
 The histogram shows how the final investment values
-are distributed across the simulations.ated average with
+are distributed across the simulations. The model also compares the simulated average with
 the theoretical expected value.
 
 Overall, the spreadsheet shows how random interest
