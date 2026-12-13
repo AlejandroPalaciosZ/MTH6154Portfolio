@@ -126,8 +126,9 @@ is higher than the coupon rate, the bond's present
 value is lower than its face value.
 
 ## Solved exercises
-### Exercise 5 and 6
-<img src="../images/Week%204%20Q.png" width="600">
+### Exercise 5a and 6
+<img src="../images/Week%204%20Q5.png" width="600">
+<img src="../images/Week%204%20Q6.png" width="600">
 <details>
 <summary>Click to view solutions</summary>
 <br>

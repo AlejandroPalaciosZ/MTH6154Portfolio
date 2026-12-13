@@ -149,5 +149,4 @@ the assets and liability have the same present value
 at 5%, but the assets have a small surplus when
 interest rates change to 4% or 6%.
 
-Overall, the model shows how duration and convexityility against small changes
-in interest rates.
+Overall, the model shows how duration and convexity can help protect a liability against small changes in interest rates.
