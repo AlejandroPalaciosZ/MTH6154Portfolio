@@ -5,20 +5,26 @@ In Week 2, we looked at present value, which tells us how
 much money received in the future is worth today. We
 calculate this by discounting future payments using an
 interest rate.
+
 $$
 PV=\frac{V}{(1+r)^t}
 $$
+
 We also looked at cash flows, where we receive or pay
 different amounts over time. To find their total present
 value, we discount each payment $a_t$ and add them together.
+
 $$
 PV=\sum_{t=1}^{n}\frac{a_t}{(1+r)^t}
 $$
+
 A perpetuity is when the same payment is received every
 year forever. Where:
+
 $$
 PV=\frac{a}{r}
 $$
+
 We also learned how to compare payments made at different
 times by comparing their present values.
 
@@ -44,30 +50,39 @@ assuming an annual interest rate of 5%.
 ### 1. Present value of the payments
 To find the present value, I discount each future payment
 back to today using:
+
 $$
 PV=\sum_{t=1}^{n}\frac{a_t}{(1+r)^t}
 $$
+
 Substituting the values:
+
 $$
 PV=\frac{600}{1.05}
 +\frac{600}{1.05^2}
 +\frac{600}{1.05^3}
 $$
+
 $$
 PV=571.43+544.22+518.30
 $$
+
 $$
 PV=£1,633.95
 $$
+
 ### 2. Net present value (NPV)
 The investment costs £1,500, so I subtract this from
 the present value of the future payments.
+
 $$
 NPV=PV-\text{Initial Investment}
 $$
+
 $$
 NPV=1633.95-1500
 $$
+
 $$
 NPV=£133.95
 $$

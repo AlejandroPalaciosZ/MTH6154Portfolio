@@ -9,31 +9,39 @@ an investment will be worth in the future.
 We first looked at a fixed random interest rate,
 where one rate is chosen and stays the same
 throughout the investment period.
+
 $$
 P(1+R)^n
 $$
+
 We then looked at varying interest rates, where
 the interest rate can change each year. The final
 amount depends on the different rates applied
 over the investment period.
+
 $$
 S_n=\prod_{i=0}^{n-1}(1+R_i)
 $$
+
 We also learned how to calculate the expected value
 and variance of an investment. The expected value
 tells us the average amount we would expect, while
 the variance measures how much the possible results
 differ from this average.
+
 $$
 \mathbb{E}(PS_n)=P(1+\mu)^n
 $$
+
 We also looked at regular deposits, where money is
 added to an investment over time. The accumulated
 value depends on the previous balance, the new
 deposit and the interest rate for that year.
+
 $$
 A_n=(A_{n-1}+P_{n-1})(1+R_{n-1})
 $$
+
 Finally, we looked at log-normal distributions,
 which can be used to model random interest-rate
 growth and calculate the probability of reaching
@@ -87,31 +95,40 @@ $$
 $$
 2000(1.07)^2=£2,289.80
 $$
+
 ### 2. Calculate the expected value
 To find the expected value, I multiply each
 possible final amount by its probability and
 add the results together.
 
 Using:
+
 $$
 \mathbb{E}[P(1+R)^n]
 $$
+
 Substituting the values:
+
 $$
 \mathbb{E}[P(1+R)^2]
 =0.25(2121.80)+0.50(2205)+0.25(2289.80)
 $$
+
 $$
 =530.45+1102.50+572.45
 $$
+
 $$
 \mathbb{E}[P(1+R)^2]=£2,205.40
 $$
+
 ### 3. Calculate the expected interest earned
 The initial investment was £2,000.
+
 $$
 2205.40-2000=£205.40
 $$
+
 ### 4. Conclusion
 The expected final value of my investment is
 £2,205.40, meaning I would expect to earn
@@ -126,12 +143,14 @@ are different possible interest rates.
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
+### Exercise 2 and 4a
+<details>
+<summary>Click to view solutions</summary>
+<br>
+<img src="../images/Week%205%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
-
 [05-StochasticInterestRates.xlsx](../spreadsheets/05-StochasticInterestRates.xlsx)
 
 This spreadsheet shows how an investment grows when

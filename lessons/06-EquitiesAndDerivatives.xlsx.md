@@ -14,9 +14,11 @@ Unlike options, forwards are obligations, meaning
 the contract must be fulfilled. The fair forward
 price is calculated using the current share price
 and the discount factor.
+
 $$
 F=\frac{S}{D(T)}
 $$
+
 We then looked at options, which give the buyer the
 right, but not the obligation, to buy or sell an asset
 at a fixed price. A call option gives the right to buy,
@@ -31,9 +33,11 @@ We also looked at log-normal distributions, which
 can be used to model random investment growth
 and calculate the probability of reaching a
 particular future value.
+
 $$
 S_n\sim\operatorname{LogNormal}(n\mu,n\sigma^2)
 $$
+
 Overall, this lesson showed how shares, forwards
 and options work, and how their values depend on
 changes in the underlying asset price.
@@ -50,23 +54,31 @@ The current share price is £80, the interest rate
 is 4% and the contract expires in 2 years.
 
 Using the formula:
+
 $$
 F=\frac{S}{D(T)}
 $$
+
 With continuous compounding:
+
 $$
 D(T)=e^{-rT}
 $$
+
 Substituting the values:
+
 $$
 F=\frac{80}{e^{-0.04(2)}}
 $$
+
 $$
 F=80e^{0.08}
 $$
+
 $$
 F\approx £86.66
 $$
+
 This means I can agree today to buy the share
 for £86.66 in 2 years.
 ### 2. Calculate the forward payoff
@@ -74,13 +86,17 @@ Suppose the share price increases to £95
 when the contract expires.
 
 The payoff from the long forward is:
+
 $$
 S(T)-F
 $$
+
 Substituting the values:
+
 $$
 95-86.66=£8.34
 $$
+
 This means I gain £8.34 because I agreed to
 buy the share for less than its market value.
 ### 3. Calculate the call option payoff
@@ -91,18 +107,24 @@ The call option gives me the right to buy
 the share for £85 when the option expires.
 
 Using the formula:
+
 $$
 (S(T)-K)^+
 $$
+
 If the share price increases to £95:
+
 $$
 (95-85)^+=£10
 $$
+
 The call option has a payoff of £10.
 However, if the share price falls to £75:
+
 $$
 (75-85)^+=£0
 $$
+
 I would not exercise the option because
 buying the share for £85 would be more
 expensive than buying it in the market.
