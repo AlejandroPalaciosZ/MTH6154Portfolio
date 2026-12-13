@@ -133,11 +133,40 @@ have an initial cost.
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
+### Exercise 3 and 4
+<details>
+<summary>Click to view solutions</summary>
+<br>
+<img src="../images/Week%206%20Solutions.jpg" width="500">
+</details>
 
 ## Spreadsheet
 
-[06-EquitiesAndDerivatives.xlsx](../spreadsheets/06-EquitiesAndDerivatives.xlsx): what it
-does, which cells to change and what to look at.
+[06-EquitiesAndDerivatives.xlsx](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
+
+This spreadsheet shows how forward contracts and
+European call and put options work.
+
+The model calculates the fair forward price and
+shows how the payoffs change depending on the
+share price at expiry.
+
+The blue cells can be changed to test different values:
+
+- **B6:** Current share price.
+- **B7:** Option strike price.
+- **B8:** Time to expiry.
+- **B9:** Continuously compounded interest rate.
+- **B10:** Price increment, which controls the range
+  and spacing of share prices in the charts.
+- **B11:** Share price at expiry.
+
+Changing these inputs updates the calculations
+and the payoff charts.
+
+The spreadsheet includes three charts showing
+the payoffs of call options, put options and
+forward contracts.
+
+Overall, the model showsracts depend on the share price
+and how the fair forward price is calculated.
